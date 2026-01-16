@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fixed AI-Generated Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+      <h1>🐛 Fixed AI-Generated Website</h1>
+
+      <div class="warning">
+          <h2>⚠️ Known Issues Fixed:</h2>
+          <ul>
+              <li>Dropdown menu now closes properly</li>
+              <li>No memory leaks / event stacking</li>
+              <li>Modal closes with overlay click and Escape key</li>
+              <li>No global variable pollution</li>
+              <li>Keyboard accessibility enabled</li>
+          </ul>
+      </div>
+
+      <nav>
+          <ul class="nav-menu">
+              <li class="nav-item">
+                  <a href="#" class="nav-link">Home</a>
+              </li>
+              <li class="nav-item">
+                  <a href="#" class="nav-link dropdown-toggle" id="servicesDropdown">Services</a>
+                  <div class="dropdown-menu" id="servicesMenu">
+                      <a href="#" class="dropdown-item">Web Development</a>
+                      <a href="#" class="dropdown-item">Mobile Apps</a>
+                      <a href="#" class="dropdown-item">Consulting</a>
+                      <a href="#" class="dropdown-item">Support</a>
+                  </div>
+              </li>
+              <li class="nav-item">
+                  <a href="#" class="nav-link">About</a>
+              </li>
+              <li class="nav-item">
+                  <a href="#" class="nav-link">Contact</a>
+              </li>
+          </ul>
+      </nav>
+
+      <div class="content">
+          <div class="card">
+              <h3>Test the Modal</h3>
+              <p>Click the button below to open a modal window. Try closing it different ways!</p>
+              <button class="btn" id="openModalBtn">Open Modal</button>
+          </div>
+
+          <div class="card">
+              <h3>Your Mission</h3>
+              <p>All known issues fixed, including memory leaks, global variables, and keyboard accessibility.</p>
+          </div>
+      </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+      <div class="modal" tabindex="-1">
+          <div class="modal-header">
+              <h2 class="modal-title">Welcome!</h2>
+              <button class="close-btn" id="closeModalBtn">&times;</button>
+          </div>
+          <div class="modal-body">
+              <p>This modal can now be closed properly with Escape key or overlay click.</p>
+          </div>
+      </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
